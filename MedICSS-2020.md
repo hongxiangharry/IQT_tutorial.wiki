@@ -13,6 +13,7 @@ Harry Hongxiang Lin, Matteo Figini.
 Aaron Lee, Bene Wiestler, Eimear O'Sulllivan, Maggie Fraser, Minh-son To, Puneet Dheer, Siddhesh Thakur.
 
 ![All participants. Picture was edited by Maggie Fraser.](https://github.com/hongxiangharry/IQT_tutorial/blob/gh-pages/MedICSS20/img/participant2020.png)
+
 (Great thanks to Maggie who edited this photo.)
 
 ## Some feelings after the project
